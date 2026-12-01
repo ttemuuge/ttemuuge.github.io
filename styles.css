@@ -21,14 +21,14 @@
   --red: #CF2A1D;
   --plate: #FFFFFF;
   --hatch: #232823;
+  --on-red: #FFFFFF;
   --sans: "Fira Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --mono: "LM Mono", ui-monospace, Menlo, Consolas, monospace;
   --u: 24px;              /* one grid square */
   --max: 1152px;          /* 48 squares */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+:root[data-theme="dark"] {
     color-scheme: dark;
     --paper: #151915;
     --grid: #1D231E;
@@ -37,8 +37,23 @@
     --ink-2: #9DA89F;
     --rule: #3A453B;
     --red: #FF6656;
+    --on-red: #151915;
     --plate: #EEF1EC;
     --hatch: #E3E8E1;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --paper: #151915;
+      --grid: #1D231E;
+      --grid-major: #252D26;
+      --ink: #E3E8E1;
+      --ink-2: #9DA89F;
+      --rule: #3A453B;
+      --red: #FF6656;
+      --on-red: #151915;
+      --plate: #EEF1EC;
+      --hatch: #E3E8E1;
   }
 }
 
@@ -71,7 +86,9 @@ a { color: inherit; text-decoration-line: underline; text-decoration-thickness: 
 a:hover { color: var(--red); text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 
-p { margin: 0 0 1em; max-width: 66ch; }
+p { margin: 0 0 1em; max-width: 66ch; text-wrap: pretty; }
+h1, h2 { text-wrap: balance; }
+[id] { scroll-margin-top: 84px; }
 h1, h2, h3 { font-weight: 600; margin: 0; line-height: 1.15; }
 h3 { font-size: 19px; line-height: 1.35; margin-bottom: 6px; }
 
@@ -95,10 +112,23 @@ h3 { font-size: 19px; line-height: 1.35; margin-bottom: 6px; }
 .sheet-head nav a { text-decoration: none; }
 .sheet-head nav a[aria-current="page"], .sheet-head nav a:hover { text-decoration: underline; text-decoration-color: var(--red); }
 .sheet-head .sheet { font-family: var(--mono); font-size: 15px; color: var(--ink-2); }
+.theme-toggle {
+  appearance: none; background: none; border: 0; padding: 6px; margin: -6px -6px -6px -4px;
+  color: var(--ink-2); cursor: pointer; align-self: center; display: grid; place-items: center;
+}
+.theme-toggle:hover { color: var(--red); }
+.theme-toggle svg { transition: transform 300ms ease; }
+.theme-toggle[aria-pressed="true"] svg { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .theme-toggle svg { transition: none; } }
+.sheet-head .name { white-space: nowrap; }
 @media (max-width: 560px) {
-  .sheet-head .wrap { gap: 16px; }
+  .sheet-head .wrap { gap: 12px; font-size: 15px; }
   .sheet-head .sheet { display: none; }
-  .sheet-head nav { gap: 16px; }
+  .sheet-head nav { gap: 14px; }
+}
+@media (max-width: 374px) {
+  .sheet-head .wrap { gap: 10px; font-size: 14px; padding-inline: 16px; }
+  .sheet-head nav { gap: 10px; }
 }
 
 /* ---------- Page structure ---------- */
@@ -151,11 +181,10 @@ figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--i
   position: absolute; transform: translate(-50%, -50%);
   width: 30px; height: 30px; border-radius: 50%;
   display: grid; place-items: center;
-  background: var(--red); color: #fff;
+  background: var(--red); color: var(--on-red);
   font-family: var(--mono); font-size: 16px; line-height: 1;
   box-shadow: 0 0 0 3px #fff;
 }
-@media (prefers-color-scheme: dark) { .marker { color: #151915; } }
 .legend { list-style: none; margin: 0; padding: 0; counter-reset: k; }
 .legend li { counter-increment: k; display: grid; grid-template-columns: 30px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--rule); }
 .legend li:last-child { border-bottom: 1px solid var(--rule); }
@@ -295,3 +324,51 @@ ol.steps li::marker { font-family: var(--mono); color: var(--ink-2); }
 .next { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: calc(var(--u) * 3); }
 
 @media (max-width: 759px) { .split figure.portrait { max-width: 300px; } }
+
+/* ---------- Sheet index under the title block ---------- */
+.sheet-index { border: 1.5px solid var(--ink); border-top: 0; background: var(--paper); overflow: hidden; }
+.sheet-index ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sheet-index li { border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); margin: 0 -1px -1px 0; }
+.sheet-index a { display: flex; gap: 8px; align-items: baseline; padding: 9px 12px; text-decoration: none; font-size: 15px; }
+.sheet-index a span { font-family: var(--mono); color: var(--ink-2); }
+.sheet-index a:hover { color: var(--red); background: var(--grid); }
+.sheet-index a:hover span { color: var(--red); }
+@media (min-width: 1000px) { .sheet-index ol { grid-template-columns: repeat(9, minmax(0, 1fr)); } }
+
+/* ---------- Brief: the assignment slip, marked up in red ---------- */
+.slip { margin: 0; background: var(--plate); color: #232823; border: 1px solid var(--rule); padding: 22px 26px; max-width: 64ch; }
+.slip p { font-family: var(--mono); font-size: 17px; line-height: 1.65; margin: 0; }
+.slip del { color: #5A645C; text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 1.5px; }
+.slip ins { color: #CF2A1D; text-decoration: underline; text-decoration-color: #CF2A1D; text-decoration-thickness: 1.5px; text-underline-offset: 4px; font-family: var(--sans); font-weight: 500; }
+
+/* ---------- Callouts: legend and markers point at each other ---------- */
+.marker { transition: transform 160ms ease, box-shadow 160ms ease; cursor: default; }
+.legend li { transition: background-color 160ms ease; }
+.legend li::before { transition: background-color 160ms ease, color 160ms ease; }
+.proto-fig:has(.legend li:nth-child(1):hover) .marker:nth-of-type(1),
+.proto-fig:has(.legend li:nth-child(2):hover) .marker:nth-of-type(2),
+.proto-fig:has(.legend li:nth-child(3):hover) .marker:nth-of-type(3),
+.proto-fig:has(.legend li:nth-child(4):hover) .marker:nth-of-type(4),
+.marker:hover { transform: translate(-50%, -50%) scale(1.22); box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--red); }
+.proto-fig:has(.marker:nth-of-type(1):hover) .legend li:nth-child(1)::before,
+.proto-fig:has(.marker:nth-of-type(2):hover) .legend li:nth-child(2)::before,
+.proto-fig:has(.marker:nth-of-type(3):hover) .legend li:nth-child(3)::before,
+.proto-fig:has(.marker:nth-of-type(4):hover) .legend li:nth-child(4)::before,
+.legend li:hover::before { background: var(--red); color: var(--on-red); }
+
+/* One orchestrated moment: the callouts are placed onto the photo in order */
+@keyframes place {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(0.4); }
+  to   { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .marked .marker { animation: place 380ms cubic-bezier(.2, .9, .25, 1.15) backwards; }
+  .marked .marker:nth-of-type(1) { animation-delay: 350ms; }
+  .marked .marker:nth-of-type(2) { animation-delay: 470ms; }
+  .marked .marker:nth-of-type(3) { animation-delay: 590ms; }
+  .marked .marker:nth-of-type(4) { animation-delay: 710ms; }
+}
+
+/* ---------- Work list: rows read as one target ---------- */
+.contents a { margin-inline: -12px; padding-inline: 12px; transition: background-color 140ms ease; }
+.contents a:hover { background: var(--grid); }

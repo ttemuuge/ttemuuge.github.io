@@ -1,290 +1,765 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UV Cabinet Cleaner, Temuuge Teluun</title>
-<meta name="description" content="[One sentence describing the UV Cabinet Cleaner project.]">
-<meta name="theme-color" content="#F1F4EE" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151915" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="UV Cabinet Cleaner, Temuuge Teluun">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/fira-sans-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UV Cabinet Cleaner, Temuuge Teluun</title>
+    <meta
+      name="description"
+      content="[One sentence describing the UV Cabinet Cleaner project.]"
+    />
+    <meta
+      name="theme-color"
+      content="#F1F4EE"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#151915"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta property="og:title" content="UV Cabinet Cleaner, Temuuge Teluun" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <script>
+      try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <link
+      rel="preload"
+      href="fonts/fira-sans-regular.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-<header class="sheet-head">
-  <div class="wrap">
-    <a class="name" href="index.html">Temuuge Teluun</a>
-    <nav aria-label="Main">
-      <a href="index.html#work" aria-current="page">Work</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Contact</a>
-    </nav>
-    <span class="sheet">Sheet 2 of 2</span>
-  </div>
-</header>
-
-<main id="main">
-
-  <!-- ============ TITLE ============ -->
-  <section class="wrap cs-head" aria-labelledby="title">
-    <h1 id="title">UV Cabinet Cleaner</h1>
-    <!-- EDIT: one sentence on what it is and the problem it solves -->
-    <p class="lead">[One sentence on what the cabinet is and the problem it solves.]</p>
-    <dl class="title-block cols-4">
-      <div class="wide"><dt>Project</dt><dd>Team design project, Design &amp; Entrepreneurship</dd></div>
-      <div><dt>Term</dt><dd>Fall 2026</dd></div>
-      <div><dt>Status</dt><dd>Final prototype, UV system planned</dd></div>
-      <div class="wide"><dt>Team</dt><dd>Jayden Dunlap, Matayo Wankiiri-Hale, Temuuge Teluun</dd></div>
-      <div class="wide"><dt>My role</dt><dd>[What you personally did]</dd></div>
-      <div class="wide"><dt>Methods</dt><dd>Observation, interviews, peer feedback, low-fidelity prototyping</dd></div>
-      <div class="wide"><dt>Built with</dt><dd>Laser-cut MDF, 3D-printed parts</dd></div>
-    </dl>
-
-    <div class="proto-fig">
-      <figure>
-        <div class="plate bleed marked">
-          <picture>
-            <source type="image/webp" srcset="images/prototype-600.webp 600w, images/prototype-896.webp 896w" sizes="(min-width: 860px) 540px, 90vw">
-            <img src="images/prototype-896.jpg" width="896" height="1200" fetchpriority="high"
-                 alt="Laser-cut wooden cabinet with its door open, a red 3D-printed rack inside, a red ring handle on the left side, and a red timer button on the right side.">
-          </picture>
-          <!-- Marker positions are percentages of the photo. If you swap the photo, adjust left/top. -->
-          <span class="marker" style="left:57%;top:37%" aria-hidden="true">1</span>
-          <span class="marker" style="left:50%;top:60%" aria-hidden="true">2</span>
-          <span class="marker" style="left:89%;top:66%" aria-hidden="true">3</span>
-          <span class="marker" style="left:6.5%;top:56%" aria-hidden="true">4</span>
-        </div>
-        <figcaption><span class="fig">Fig. 1</span>Final prototype. Background removed with Adobe Firefly; the unedited photo is Fig. 4.</figcaption>
-      </figure>
-      <ol class="legend" aria-label="Parts of the prototype">
-        <li><span><b>Chamber</b>Designed for various grips, keyboards, mice, headphone covers, etc.</span></li>
-        <li><span><b>Rack</b>For placing used equipment. Supports heavy objects and rough daily use.</span></li>
-        <li><span><b>Timer</b>Ensures proper cleaning duration.</span></li>
-        <li><span><b>Handle</b>Super sturdy handle designed for everyday use.</span></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ============ 1 PROBLEM ============ -->
-  <section class="wrap block" aria-labelledby="s1">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">1</span><h2 id="s1">Problem</h2></div>
-      <div>
-        <ul class="plain">
-          <li>A large amount of wipes and plastic wrappers are used every day to clean equipment such as grips, seating, keyboards and mice.</li>
-          <li>Alongside wipes being thrown away, they are also not very biodegradable, making them even worse for the environment.</li>
-          <li>It's difficult to find an efficient replacement, as normal rags wouldn't last as long and require additional cleaning.</li>
-        </ul>
-        <p>[Optional: a few sentences in your own words on why this problem mattered to you.]</p>
+    <header class="sheet-head">
+      <div class="wrap">
+        <a class="name" href="index.html">Temuuge Teluun</a>
+        <nav aria-label="Main">
+          <a href="index.html#work" aria-current="page">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <span class="sheet">Sheet 2 of 2</span>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch between light and dark">
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15z" fill="currentColor"/></svg>
+        </button>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ============ 2 RESEARCH ============ -->
-  <section class="wrap block" aria-labelledby="s2">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">2</span><h2 id="s2">Research</h2></div>
-      <div class="stack">
-        <p>[Where you observed and who you talked to, in two or three sentences.]</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Method</th><th class="num">Count</th><th>When</th></tr></thead>
-            <tbody>
-              <tr><td data-label="Method">Observation sessions</td><td class="num" data-label="Count">3</td><td data-label="When">[dates]</td></tr>
-              <tr><td data-label="Method">Problem interviews</td><td class="num" data-label="Count">6</td><td data-label="When">Sep 15–16, 2026</td></tr>
-              <tr><td data-label="Method">Prototype interviews</td><td class="num" data-label="Count">6</td><td data-label="When">Nov 11, 2026</td></tr>
-              <tr><td data-label="Method">Peer feedback responses</td><td class="num" data-label="Count">64</td><td data-label="When">[presentation date]</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <h3>What we heard</h3>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Finding</th><th>Source</th></tr></thead>
-            <tbody>
-              <tr><td data-label="Finding">All 6 problem interviewees named convenience as a main reason they use disposables</td><td data-label="Source">Problem interviews</td></tr>
-              <tr><td data-label="Finding">Users and staff rarely wipe equipment down after use</td><td data-label="Source">Prototype interviews, including a Rec Center employee</td></tr>
-              <tr><td data-label="Finding">Wipes are often stocked in inconvenient spots</td><td data-label="Source">Rec Center employee</td></tr>
-              <tr><td data-label="Finding">7 classmates said current wipes leave equipment wet or covered in residue</td><td data-label="Source">Peer feedback</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="quotes">
-          <blockquote>“more effective than using a wipe to clean equipment”<cite>ENGR 11 peer feedback</cite></blockquote>
-          <blockquote>“It is a very simple yet smart design.”<cite>ENGR 11 peer feedback</cite></blockquote>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 3 HOW MIGHT WE ============ -->
-  <section class="wrap block" aria-labelledby="s3">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">3</span><h2 id="s3">How might we</h2></div>
-      <div class="stack">
-        <p>[One sentence on how your question narrowed as you learned more.]</p>
-        <div class="table-wrap">
-          <table class="stack">
-            <thead><tr><th class="num">Rev</th><th>Question</th><th>Why it changed</th></tr></thead>
-            <tbody>
-              <tr class="superseded"><td class="num" data-label="Rev">A</td><td class="q" data-label="Question"><span class="q-text">[Your first HMW question]</span></td><td data-label="Why it changed">[What you learned that made you change it]</td></tr>
-              <tr class="superseded"><td class="num" data-label="Rev">B</td><td class="q" data-label="Question"><span class="q-text">[Your second HMW question]</span></td><td data-label="Why it changed">[What you learned that made you change it]</td></tr>
-              <tr class="current"><td class="num" data-label="Rev">C</td><td class="q" data-label="Question"><span class="q-text">How might we increase sustainability at the Recreation and Wellness Center?</span></td><td data-label="Why it changed"><span class="tag">Current</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 4 CONCEPTS ============ -->
-  <section class="wrap block" aria-labelledby="s4">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">4</span><h2 id="s4">Concepts</h2></div>
-      <div class="stack">
-        <p>[One or two sentences: you built three low-res prototypes, each tackling one issue you found.]</p>
-        <!-- PHOTOS: overwrite images/concept-1.jpg, -2.jpg, -3.jpg with photos of your low-res prototypes -->
-        <div class="gallery three">
-          <figure>
-            <div class="plate"><img class="ratio-4-3" src="images/concept-1.jpg" width="1200" height="900" loading="lazy" alt="[Describe the edible utensils prototype]"></div>
-            <figcaption><span class="fig">Fig. 2a</span>Edible utensils</figcaption>
-          </figure>
-          <figure>
-            <div class="plate selected"><img class="ratio-4-3" src="images/concept-2.jpg" width="1200" height="900" loading="lazy" alt="[Describe the low-res UV cabinet prototype]"></div>
-            <figcaption><span class="fig">Fig. 2b</span>UV cabinet <span class="tag">Selected</span></figcaption>
-          </figure>
-          <figure>
-            <div class="plate"><img class="ratio-4-3" src="images/concept-3.jpg" width="1200" height="900" loading="lazy" alt="[Describe the sanitation station prototype]"></div>
-            <figcaption><span class="fig">Fig. 2c</span>Equipment sanitation station</figcaption>
-          </figure>
-        </div>
-        <figure>
-          <div class="bars" role="img" aria-label="Classmates' favorite concept: sanitation station 32 votes, UV cabinet 25, edible utensils 7.">
-            <div class="bar"><span class="label">Sanitation station</span><span class="track"><span class="fill" style="--v:50%;display:block"></span></span><span class="value">32 (50%)</span></div>
-            <div class="bar ours"><span class="label">UV cabinet</span><span class="track"><span class="fill" style="--v:39%;display:block"></span></span><span class="value">25 (39%)</span></div>
-            <div class="bar"><span class="label">Edible utensils</span><span class="track"><span class="fill" style="--v:11%;display:block"></span></span><span class="value">7 (11%)</span></div>
+    <main id="main">
+      <!-- ============ TITLE ============ -->
+      <section class="wrap cs-head" aria-labelledby="title">
+        <h1 id="title">UV Cabinet Cleaner</h1>
+        <!-- EDIT: one sentence on what it is and the problem it solves -->
+        <p class="lead">
+          An enclosed cabinet that cleans various equipment with UV light
+          instead of wipes or rags and sprays
+        </p>
+        <dl class="title-block cols-4">
+          <div class="wide">
+            <dt>Project</dt>
+            <dd>Team design project, Design &amp; Entrepreneurship</dd>
           </div>
-          <figcaption><span class="fig">Fig. 3</span>Classmates' favorite concept, n = 64. [Why your team chose the UV cabinet anyway.]</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
+          <div>
+            <dt>Term</dt>
+            <dd>Fall 2026</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Final prototype completed, UV lighting planned</dd>
+          </div>
+          <div class="wide">
+            <dt>Team</dt>
+            <dd>Jayden Dunlap, Matayo Wankiiri-Hale, Temuuge Teluun</dd>
+          </div>
+          <div class="wide">
+            <dt>My role</dt>
+            <dd>
+              The 3 of us shared the responsibility of conducting research,
+              interviews and observations. Though, during the later stages, I
+              helped assemble the final prototype and fully worked on the poster
+              design.
+            </dd>
+          </div>
+          <div class="wide">
+            <dt>Methods</dt>
+            <dd>Observation, interviews, peer feedback, low-res prototyping</dd>
+          </div>
+          <div class="wide">
+            <dt>Built with</dt>
+            <dd>Laser cut fibreboard, 3D printed parts</dd>
+          </div>
+        </dl>
+        <nav class="sheet-index" aria-label="Sections on this sheet">
+          <ol>
+            <li><a href="#s1"><span>1</span>Brief</a></li>
+            <li><a href="#s2"><span>2</span>Problem</a></li>
+            <li><a href="#s3"><span>3</span>Research</a></li>
+            <li><a href="#s4"><span>4</span>HMW</a></li>
+            <li><a href="#s5"><span>5</span>Concepts</a></li>
+            <li><a href="#s6"><span>6</span>Feedback</a></li>
+            <li><a href="#s7"><span>7</span>Prototype</a></li>
+            <li><a href="#s8"><span>8</span>Value</a></li>
+            <li><a href="#s9"><span>9</span>Reflection</a></li>
+          </ol>
+        </nav>
 
-  <!-- ============ 5 FEEDBACK & CHANGES ============ -->
-  <section class="wrap block" aria-labelledby="s5">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">5</span><h2 id="s5">Feedback and changes</h2></div>
-      <div class="stack">
-        <p>[One sentence on how you tested the prototypes with users.]</p>
-        <div class="table-wrap">
-          <table class="stack">
-            <thead><tr><th>Feedback</th><th>From</th><th>Change</th></tr></thead>
-            <tbody>
-              <tr><td data-label="Feedback">Will larger items fit?</td><td class="nowrap" data-label="From">7 classmates</td><td data-label="Change">[What you changed, e.g. interior size]</td></tr>
-              <tr><td data-label="Feedback">Strong UV can break down some materials over time</td><td class="nowrap" data-label="From">Interviewee</td><td data-label="Change">Tuned UV intensity and exposure time</td></tr>
-              <tr><td data-label="Feedback">How long does a cycle take?</td><td class="nowrap" data-label="From">4 classmates</td><td data-label="Change">[e.g. added a timer, cycle length]</td></tr>
-              <tr><td data-label="Feedback">Wireless charging pads would make manufacturing hard and costly</td><td class="nowrap" data-label="From">Team review</td><td data-label="Change">Removed the wireless charging pads</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ 6 FINAL PROTOTYPE ============ -->
-  <section class="wrap block" aria-labelledby="s6">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">6</span><h2 id="s6">Final prototype</h2></div>
-      <div class="stack">
-        <p>An enclosed cabinet that cleans various equipment with UV light instead of wipes, rags, or sprays. It is designed for staff to put in used equipment such as grips, keyboards and mice, in the fitness areas and the E-Rec Center.</p>
-        <div class="split">
+        <div class="proto-fig">
           <figure>
-            <div class="plate bleed">
+            <div class="plate bleed marked">
               <picture>
-                <source type="image/webp" srcset="images/prototype-unedited-900.webp">
-                <img src="images/prototype-unedited-900.jpg" width="900" height="1200" loading="lazy" alt="The same prototype photographed on carpet before editing.">
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/prototype-600.webp 600w,
+                    images/prototype-896.webp 896w
+                  "
+                  sizes="(min-width: 860px) 540px, 90vw"
+                />
+                <img
+                  src="images/prototype-896.jpg"
+                  width="896"
+                  height="1200"
+                  fetchpriority="high"
+                  alt="Laser-cut wooden cabinet with its door open, a red 3D-printed rack inside, a red ring handle on the left side, and a red timer button on the right side."
+                />
               </picture>
+              <!-- Marker positions are percentages of the photo. If you swap the photo, adjust left/top. -->
+              <span
+                class="marker"
+                style="left: 57%; top: 37%"
+                aria-hidden="true"
+                >1</span
+              >
+              <span
+                class="marker"
+                style="left: 50%; top: 60%"
+                aria-hidden="true"
+                >2</span
+              >
+              <span
+                class="marker"
+                style="left: 89%; top: 66%"
+                aria-hidden="true"
+                >3</span
+              >
+              <span
+                class="marker"
+                style="left: 6.5%; top: 56%"
+                aria-hidden="true"
+                >4</span
+              >
             </div>
-            <figcaption><span class="fig">Fig. 4</span>The prototype as built, before photo editing.</figcaption>
+            <figcaption>
+              <span class="fig">Fig. 1</span>Final prototype. Background removed
+              with Adobe Firefly; the unedited photo is Fig. 4.
+            </figcaption>
           </figure>
+          <ol class="legend" aria-label="Parts of the prototype">
+            <li>
+              <span
+                ><b>Chamber</b>Designed for various grips, keyboards, mice,
+                headphone covers, etc.</span
+              >
+            </li>
+            <li>
+              <span
+                ><b>Rack</b>For placing used equipment. Supports heavy objects
+                and rough daily use.</span
+              >
+            </li>
+            <li>
+              <span><b>Timer</b>Ensures proper cleaning duration.</span>
+            </li>
+            <li>
+              <span
+                ><b>Handle</b>Super sturdy handle designed for everyday
+                use.</span
+              >
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ 1 BRIEF ============ -->
+      <section class="wrap block" aria-labelledby="s1">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">1</span>
+            <h2 id="s1">Brief</h2>
+          </div>
+          <figure class="brief">
+            <blockquote class="slip">
+              <p>
+                Design a way to reduce or eliminate the use of single-use
+                disposable items at a Pitt or other on-campus non-dining location
+                (e.g., gyms, classrooms, dorms).
+                <del>[Identify/specify the location]</del>
+                <ins>Recreation and Wellness Center</ins>
+              </p>
+            </blockquote>
+            <figcaption>Project prompt 5, as assigned. The location in red is the one our team chose.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ 2 PROBLEM ============ -->
+      <section class="wrap block" aria-labelledby="s2">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">2</span>
+            <h2 id="s2">Problem</h2>
+          </div>
+          <div>
+            <ul class="plain">
+              <li>
+                A large amount of wipes and plastic wrappers are used every day
+                to clean equipment such as grips, seating, keyboards and mice.
+              </li>
+              <li>
+                Alongside wipes being thrown away, they are also not very
+                biodegradable, making them even worse for the environment.
+              </li>
+              <li>
+                It's difficult to find an efficient replacement, as normal rags
+                wouldn't last as long and require additional cleaning.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 3 RESEARCH ============ -->
+      <section class="wrap block" aria-labelledby="s3">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">3</span>
+            <h2 id="s3">Research</h2>
+          </div>
           <div class="stack">
+            <p>
+              I observed at the Recreation and Wellness Center and interviewed
+              staff & users.
+            </p>
             <div class="table-wrap">
               <table>
-                <thead><tr><th>Part</th><th>Detail</th><th>Status</th></tr></thead>
+                <thead>
+                  <tr>
+                    <th>Method</th>
+                    <th class="num">Count</th>
+                    <th>When</th>
+                  </tr>
+                </thead>
                 <tbody>
-                  <tr><td data-label="Part">Enclosure</td><td data-label="Detail">Laser-cut MDF panels, hinged door</td><td data-label="Status">Built</td></tr>
-                  <tr><td data-label="Part">Rack, handle, timer</td><td data-label="Detail">3D-printed</td><td data-label="Status">Built</td></tr>
-                  <tr><td data-label="Part">UV source</td><td data-label="Detail">UV-C LEDs</td><td data-label="Status">Planned</td></tr>
-                  <tr><td data-label="Part">Safety</td><td data-label="Detail">Auto shut-off when the door opens</td><td data-label="Status">Planned</td></tr>
-                  <tr><td data-label="Part">Cycle</td><td data-label="Detail">[about X] minutes</td><td data-label="Status">Planned</td></tr>
+                  <tr>
+                    <td data-label="Method">Observation sessions</td>
+                    <td class="num" data-label="Count">3</td>
+                    <td data-label="When">Sep 9, 2026</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Method">Problem interviews</td>
+                    <td class="num" data-label="Count">6</td>
+                    <td data-label="When">Sep 15–16, 2026</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Method">Prototype interviews</td>
+                    <td class="num" data-label="Count">6</td>
+                    <td data-label="When">Nov 11, 2026</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Method">Peer feedback responses</td>
+                    <td class="num" data-label="Count">64</td>
+                    <td data-label="When">Oct 20, 2026</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
-            <div>
-              <h3>How it's used</h3>
-              <ol class="steps">
-                <li>Put the items in</li>
-                <li>Close the door</li>
-                <li>Start the timer</li>
-                <li>Take the items out</li>
-              </ol>
+            <h3>What we heard</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Finding</th>
+                    <th>Source</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Finding">
+                      All 6 problem interviewees named convenience as a main
+                      reason they use disposables
+                    </td>
+                    <td data-label="Source">Problem interviews</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Finding">
+                      Users and staff rarely wipe equipment down after use
+                    </td>
+                    <td data-label="Source">
+                      Prototype interviews, including a Rec Center employee
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Finding">
+                      Wipes are often stocked in inconvenient spots
+                    </td>
+                    <td data-label="Source">Rec Center employee</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Finding">
+                      7 classmates said current wipes leave equipment wet or
+                      covered in residue
+                    </td>
+                    <td data-label="Source">Peer feedback</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="quotes">
+              <blockquote>
+                “more effective than using a wipe to clean equipment”<cite
+                  >ENGR 11 peer feedback</cite
+                >
+              </blockquote>
+              <blockquote>
+                “It is a very simple yet smart design.”<cite
+                  >ENGR 11 peer feedback</cite
+                >
+              </blockquote>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- ============ 7 VALUE ============ -->
-  <section class="wrap block" aria-labelledby="s7">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">7</span><h2 id="s7">Value</h2></div>
-      <div class="stack">
-        <p class="boxed">We help gym users and staff enjoy sanitized equipment by creating UV cleaning cabinets.</p>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Benefit</th><th>Evidence</th></tr></thead>
-            <tbody>
-              <tr><td data-label="Benefit">Less waste overall</td><td data-label="Evidence">[e.g. no disposable wipes; one classmate uses 4–5 per workout]</td></tr>
-              <tr><td data-label="Benefit">Safe for electronics</td><td data-label="Evidence">[e.g. no liquid touches controllers or headsets]</td></tr>
-              <tr><td data-label="Benefit">Less effort for staff</td><td data-label="Evidence">[e.g. interviewees said equipment rarely gets wiped down]</td></tr>
-              <tr><td data-label="Benefit">Lower cost in the long run</td><td data-label="Evidence">[e.g. no wipes to restock]</td></tr>
-            </tbody>
-          </table>
+      <!-- ============ 4 HOW MIGHT WE ============ -->
+      <section class="wrap block" aria-labelledby="s4">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">4</span>
+            <h2 id="s4">How might we</h2>
+          </div>
+          <div class="stack">
+            <p>
+              We found that the issue at hand was very broad, which pushed us to
+              be more specific with our HMW question
+            </p>
+            <div class="table-wrap">
+              <table class="stack">
+                <thead>
+                  <tr>
+                    <th class="num">Rev</th>
+                    <th>Question</th>
+                    <th>Why it changed</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="superseded">
+                    <td class="num" data-label="Rev">A</td>
+                    <td class="q" data-label="Question">
+                      <span class="q-text"
+                        >How might we reduce waste at The Rec Center, Cathy, and
+                        Hillman?</span
+                      >
+                    </td>
+                    <td data-label="Why it changed">Too general</td>
+                  </tr>
+                  <tr class="superseded">
+                    <td class="num" data-label="Rev">B</td>
+                    <td class="q" data-label="Question">
+                      <span class="q-text"
+                        >How might we reduce waste at the Rec center?
+                      </span>
+                    </td>
+                    <td data-label="Why it changed">Still too general</td>
+                  </tr>
+                  <tr class="current">
+                    <td class="num" data-label="Rev">C</td>
+                    <td class="q" data-label="Question">
+                      <span class="q-text"
+                        >How might we increase sustainability at the Recreation
+                        and Wellness Center?</span
+                      >
+                    </td>
+                    <td data-label="Why it changed">
+                      <span class="tag">Current</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
+      </section>
+
+      <!-- ============ 5 CONCEPTS ============ -->
+      <section class="wrap block" aria-labelledby="s5">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">5</span>
+            <h2 id="s5">Concepts</h2>
+          </div>
+          <div class="stack">
+            <p>
+              We built 3 low-res prototypes, each tackling one issue we found
+            </p>
+            <!-- PHOTOS: overwrite images/concept-1.jpg, -2.jpg, -3.jpg with photos of your low-res prototypes -->
+            <div class="gallery three">
+              <figure>
+                <div class="plate">
+                  <img
+                    class="ratio-4-3"
+                    src="images/concept-1.jpg"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="Low-res prototype of edible utensils"
+                  />
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 2a</span>Edible utensils
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="plate selected">
+                  <img
+                    class="ratio-4-3"
+                    src="images/concept-2.jpg"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="Low-res prototype of the UV cabinet"
+                  />
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 2b</span>UV cabinet
+                  <span class="tag">Selected</span>
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="plate">
+                  <img
+                    class="ratio-4-3"
+                    src="images/concept-3.jpg"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="Low-res prototype of the equipment sanitation station"
+                  />
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 2c</span>Equipment sanitation station
+                </figcaption>
+              </figure>
+            </div>
+            <figure>
+              <div
+                class="bars"
+                role="img"
+                aria-label="Classmates' favorite concept: sanitation station 32 votes, UV cabinet 25, edible utensils 7."
+              >
+                <div class="bar">
+                  <span class="label">Sanitation station</span
+                  ><span class="track"
+                    ><span
+                      class="fill"
+                      style="--v: 50%; display: block"
+                    ></span></span
+                  ><span class="value">32 (50%)</span>
+                </div>
+                <div class="bar ours">
+                  <span class="label">UV cabinet</span
+                  ><span class="track"
+                    ><span
+                      class="fill"
+                      style="--v: 39%; display: block"
+                    ></span></span
+                  ><span class="value">25 (39%)</span>
+                </div>
+                <div class="bar">
+                  <span class="label">Edible utensils</span
+                  ><span class="track"
+                    ><span
+                      class="fill"
+                      style="--v: 11%; display: block"
+                    ></span></span
+                  ><span class="value">7 (11%)</span>
+                </div>
+              </div>
+              <figcaption>
+                <span class="fig">Fig. 3</span>The peer favorite prototype was
+                the equipment sanitation station, though we decided to proceed
+                with the UV cabinet as it seemed more practical and received more
+                attention during our second round of interviews
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 6 FEEDBACK & CHANGES ============ -->
+      <section class="wrap block" aria-labelledby="s6">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">6</span>
+            <h2 id="s6">Feedback and changes</h2>
+          </div>
+          <div class="stack">
+            <p>
+              One change we looked at from our feedback was identifying what
+              equipment could be sanitized using UV light and at what intensity
+              and duration
+            </p>
+            <div class="table-wrap">
+              <table class="stack">
+                <thead>
+                  <tr>
+                    <th>Feedback</th>
+                    <th>From</th>
+                    <th>Change</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Feedback">Will larger items fit?</td>
+                    <td class="nowrap" data-label="From">7 classmates</td>
+                    <td data-label="Change">Made the overall cabinet taller</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Feedback">
+                      Strong UV can break down some materials over time
+                    </td>
+                    <td class="nowrap" data-label="From">Interviewee</td>
+                    <td data-label="Change">Tuned UV intensity and duration</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Feedback">How long does a cycle take?</td>
+                    <td class="nowrap" data-label="From">4 classmates</td>
+                    <td data-label="Change">
+                      Added a timer and set default to 3 minutes
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Feedback">
+                      Wireless charging pads would make manufacturing hard and
+                      costly
+                    </td>
+                    <td class="nowrap" data-label="From">Team review</td>
+                    <td data-label="Change">
+                      Removed the wireless charging pads
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 7 FINAL PROTOTYPE ============ -->
+      <section class="wrap block" aria-labelledby="s7">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">7</span>
+            <h2 id="s7">Final prototype</h2>
+          </div>
+          <div class="stack">
+            <p>
+              An enclosed cabinet that cleans various equipment with UV light
+              instead of wipes, rags, or sprays. It is designed for staff to put
+              in used equipment such as grips, keyboards and mice, in the
+              fitness areas and the E-Rec Center.
+            </p>
+            <div class="split">
+              <figure>
+                <div class="plate bleed">
+                  <picture>
+                    <source
+                      type="image/webp"
+                      srcset="images/prototype-unedited-900.webp"
+                    />
+                    <img
+                      src="images/prototype-unedited-900.jpg"
+                      width="900"
+                      height="1200"
+                      loading="lazy"
+                      alt="The same prototype photographed on carpet before editing."
+                    />
+                  </picture>
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 4</span>The prototype as built, before
+                  photo editing.
+                </figcaption>
+              </figure>
+              <div class="stack">
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Part</th>
+                        <th>Detail</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td data-label="Part">Enclosure</td>
+                        <td data-label="Detail">
+                          Laser-cut MDF panels, hinged door
+                        </td>
+                        <td data-label="Status">Built</td>
+                      </tr>
+                      <tr>
+                        <td data-label="Part">Rack, handle, timer</td>
+                        <td data-label="Detail">3D-printed</td>
+                        <td data-label="Status">Built</td>
+                      </tr>
+                      <tr>
+                        <td data-label="Part">UV source</td>
+                        <td data-label="Detail">UV-C LEDs</td>
+                        <td data-label="Status">Planned</td>
+                      </tr>
+                      <tr>
+                        <td data-label="Part">Safety</td>
+                        <td data-label="Detail">
+                          Auto shut-off when the door opens
+                        </td>
+                        <td data-label="Status">Planned</td>
+                      </tr>
+                      <tr>
+                        <td data-label="Part">Cycle</td>
+                        <td data-label="Detail">about 3 minutes</td>
+                        <td data-label="Status">Planned</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div>
+                  <h3>How it's used</h3>
+                  <ol class="steps">
+                    <li>Put the items in</li>
+                    <li>Close the door</li>
+                    <li>Start the timer</li>
+                    <li>Take the items out</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 8 VALUE ============ -->
+      <section class="wrap block" aria-labelledby="s8">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">8</span>
+            <h2 id="s8">Value</h2>
+          </div>
+          <div class="stack">
+            <p class="boxed">
+              We help gym users and staff enjoy sanitized equipment by creating
+              UV cleaning cabinets.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Benefit</th>
+                    <th>Evidence</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Benefit">Less waste overall</td>
+                    <td data-label="Evidence">
+                      No disposable wipes, as one person uses about 4-5 per
+                      workout
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Benefit">Safe for electronics</td>
+                    <td data-label="Evidence">
+                      Liquid does not come in contact with controllers or
+                      headsets
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Benefit">Less effort for staff</td>
+                    <td data-label="Evidence">
+                      People complain that equipment barely get proper cleaning
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Benefit">Lower cost in the long run</td>
+                    <td data-label="Evidence">No need to restock wipes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 9 REFLECTION ============ -->
+      <section class="wrap block" aria-labelledby="s9">
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-num">9</span>
+            <h2 id="s9">Reflection</h2>
+          </div>
+          <div class="stack">
+            <div>
+              <h3>What I did</h3>
+              <p>
+                I observed campus, conducted multiple interviews, built my own
+                foam core prototypes, came up with many of the ideas our team
+                worked off of, and tried to push for practical solutions
+              </p>
+            </div>
+            <div>
+              <h3>What I learned</h3>
+              <p>
+                Designing a product never ends. Though our semester comes to an
+                end, we could continue developing our idea further and further
+                with greater iterations and more feedback from our users. A lot
+                of time making a product is spent working with your end user and
+                stakeholders. Instead of working on the product on your own,
+                you're always seeking clarification and advice on what's
+                valuable and what may just be a gimmick.
+              </p>
+            </div>
+            <div>
+              <h3>What I'd do next</h3>
+              <p>
+                I would approach users with our high-res prototype, spend more
+                time working on the UV lights and adding more quality of life
+                features
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="wrap next" aria-label="More">
+        <a href="index.html#work">Back to all work</a>
+        <a href="index.html#ehly">Next: ehly</a>
+      </nav>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <span>Temuuge Teluun, 2026</span>
+        <span class="mono">Sheet 2 of 2</span>
+        <span>Updated Dec 1 2026</span>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ 8 REFLECTION ============ -->
-  <section class="wrap block" aria-labelledby="s8">
-    <div class="entry">
-      <div class="entry-head"><span class="entry-num">8</span><h2 id="s8">Reflection</h2></div>
-      <div class="stack">
-        <div><h3>What I did</h3><p>[Your specific contributions: interviews you ran, parts you built, decisions you pushed for.]</p></div>
-        <div><h3>What I learned</h3><p>[One or two real lessons about the design process.]</p></div>
-        <div><h3>What I'd do next</h3><p>[The next step for the cabinet, like installing the UV system or testing cleaning time.]</p></div>
-      </div>
-    </div>
-  </section>
-
-  <nav class="wrap next" aria-label="More">
-    <a href="index.html#work">Back to all work</a>
-    <a href="index.html#pc">Next: PC-building business</a>
-  </nav>
-
-</main>
-
-<footer class="foot">
-  <div class="wrap">
-    <span>Temuuge Teluun, 2026</span>
-    <span class="mono">Sheet 2 of 2</span>
-    <span>Updated [December 2026]</span>
-  </div>
-</footer>
-</body>
+    </footer>
+    <script src="theme.js" defer></script>
+  </body>
 </html>

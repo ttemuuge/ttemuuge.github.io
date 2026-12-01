@@ -1,192 +1,390 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Temuuge Teluun, engineering portfolio</title>
-<meta name="description" content="[One sentence for search results and link previews.]">
-<meta name="theme-color" content="#F1F4EE" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151915" media="(prefers-color-scheme: dark)">
-<!-- After the site is live, put the full URL of images/prototype-896.jpg here so link previews show your prototype -->
-<meta property="og:title" content="Temuuge Teluun, engineering portfolio">
-<meta property="og:description" content="[Same sentence as the description above.]">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/fira-sans-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Temuuge Teluun, engineering portfolio</title>
+    <meta
+      name="description"
+      content="[One sentence for search results and link previews.]"
+    />
+    <meta
+      name="theme-color"
+      content="#F1F4EE"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#151915"
+      media="(prefers-color-scheme: dark)"
+    />
+    <!-- After the site is live, put the full URL of images/prototype-896.jpg here so link previews show your prototype -->
+    <meta property="og:title" content="Temuuge Teluun, engineering portfolio" />
+    <meta
+      property="og:description"
+      content="[Same sentence as the description above.]"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <script>
+      try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <link
+      rel="preload"
+      href="fonts/fira-sans-regular.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-<header class="sheet-head">
-  <div class="wrap">
-    <a class="name" href="index.html">Temuuge Teluun</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <span class="sheet">Sheet 1 of 2</span>
-  </div>
-</header>
-
-<main id="main">
-
-  <!-- ============ INTRO ============ -->
-  <section class="wrap intro" aria-labelledby="who">
-    <div>
-      <h1 id="who">Temuuge<br>Teluun</h1>
-      <!-- EDIT: one or two sentences about who you are and what you like to build -->
-      <p class="lead">[One or two sentences about who you are and what you like to build.]</p>
-      <dl class="title-block">
-        <div><dt>Studying</dt><dd>Electrical Engineering</dd></div>
-        <div><dt>Year</dt><dd>First year, [Class of 2030]</dd></div>
-        <div class="wide"><dt>School</dt><dd>Swanson School of Engineering, University of Pittsburgh</dd></div>
-        <div class="wide"><dt>Email</dt><dd><a href="mailto:[username]@pitt.edu">[username]@pitt.edu</a></dd></div>
-      </dl>
-    </div>
-    <figure>
-      <a class="plate bleed" href="uv-cabinet.html" style="display:block">
-        <picture>
-          <source type="image/webp" srcset="images/prototype-600.webp 600w, images/prototype-896.webp 896w" sizes="(min-width: 960px) 420px, 90vw">
-          <img src="images/prototype-896.jpg" width="896" height="1200" alt="The UV Cabinet Cleaner prototype: a laser-cut wooden cabinet with its door open and a red rack inside." fetchpriority="high">
-        </picture>
-      </a>
-      <figcaption><span class="fig">Fig. 1</span>UV Cabinet Cleaner, my team's design project for Design &amp; Entrepreneurship. The full write-up is on <a href="uv-cabinet.html">Sheet 2</a>.</figcaption>
-    </figure>
-  </section>
-
-  <!-- ============ WORK ============ -->
-  <section class="wrap block" id="work" aria-labelledby="work-h">
-    <h2 id="work-h" style="font-size:clamp(26px,3vw,32px)">Work</h2>
-    <div class="contents-head" aria-hidden="true"><span>Project</span><span>Role</span><span>Year</span><span>Sheet</span></div>
-    <ul class="contents">
-      <li><a href="uv-cabinet.html">
-        <span class="t"><b>UV Cabinet Cleaner</b><span>[One line: what it is, e.g. a cabinet that cleans shared gym and e-sports equipment with UV light.]</span></span>
-        <span class="r">Team of three, Design &amp; Entrepreneurship</span>
-        <span class="y">2026</span>
-        <span class="w">Sheet 2</span>
-      </a></li>
-      <li><a href="#pc">
-        <span class="t"><b>PC-building business</b><span>[One line: what the business did.]</span></span>
-        <span class="r">Founder</span>
-        <span class="y">[20XX–XX]</span>
-        <span class="w">Below</span>
-      </a></li>
-      <li><a href="#ehly">
-        <span class="t"><b>ehly.mn</b><span>[One line: what the site is.]</span></span>
-        <span class="r">[Designer and developer]</span>
-        <span class="y">[20XX]</span>
-        <span class="w">Below</span>
-      </a></li>
-    </ul>
-  </section>
-
-  <!-- ============ PC BUSINESS ============ -->
-  <section class="wrap block" id="pc" aria-labelledby="pc-h">
-    <div class="entry">
-      <div class="entry-head">
-        <h2 id="pc-h">PC-building business</h2>
-        <span class="mono muted">[20XX–20XX]</span>
+    <header class="sheet-head">
+      <div class="wrap">
+        <a class="name" href="index.html">Temuuge Teluun</a>
+        <nav aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <span class="sheet">Sheet 1 of 2</span>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch between light and dark">
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 0 0 15z" fill="currentColor"/></svg>
+        </button>
       </div>
-      <div class="stack">
-        <!-- EDIT: replace the bracketed text -->
-        <p>[What the business was and how it started.]</p>
-        <p>[How it worked: sourcing parts, pricing builds, testing, and support after the sale.]</p>
-        <p>[One specific story, like a hard diagnosis or a customer problem you solved, and what it taught you.]</p>
-        <dl class="title-block">
-          <div><dt>Role</dt><dd>Founder</dd></div>
-          <div><dt>Builds completed</dt><dd>[number]</dd></div>
-          <div><dt>Customers</dt><dd>[who they were]</dd></div>
-          <div><dt>Where</dt><dd>[city]</dd></div>
-        </dl>
-        <!-- PHOTOS: overwrite images/pc-build-1.jpg, -2.jpg, -3.jpg with your own photos (keep the same file names) -->
-        <div class="gallery three">
-          <figure>
-            <div class="plate"><img class="ratio-4-3" src="images/pc-build-1.jpg" width="1200" height="900" loading="lazy" alt="[Describe build 1]"></div>
-            <figcaption><span class="fig">Fig. 2</span>[Build name: CPU, GPU, what it was for.]</figcaption>
-          </figure>
-          <figure>
-            <div class="plate"><img class="ratio-4-3" src="images/pc-build-2.jpg" width="1200" height="900" loading="lazy" alt="[Describe build 2]"></div>
-            <figcaption><span class="fig">Fig. 3</span>[Build name: CPU, GPU, what it was for.]</figcaption>
-          </figure>
-          <figure>
-            <div class="plate"><img class="ratio-4-3" src="images/pc-build-3.jpg" width="1200" height="900" loading="lazy" alt="[Describe build 3]"></div>
-            <figcaption><span class="fig">Fig. 4</span>[Build name: CPU, GPU, what it was for.]</figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ============ EHLY.MN ============ -->
-  <section class="wrap block" id="ehly" aria-labelledby="ehly-h">
-    <div class="entry">
-      <div class="entry-head">
-        <h2 id="ehly-h">ehly.mn</h2>
-        <span class="mono muted">[20XX]</span>
-      </div>
-      <div class="stack">
-        <!-- When the site is back up: delete the status line and change ehly.mn below into
-             <a href="https://ehly.mn">ehly.mn</a> -->
-        <p class="status">Offline while I rebuild it</p>
-        <p>[What ehly.mn is and who it's for.]</p>
-        <p>[What you built and the tools you used.]</p>
-        <p>[What you're changing in the rebuild.]</p>
-        <figure>
-          <div class="plate"><img class="ratio-16-10" src="images/ehly-screenshot.jpg" width="1440" height="900" loading="lazy" alt="[Describe the screenshot of ehly.mn]"></div>
-          <figcaption><span class="fig">Fig. 5</span>[What the screenshot shows.]</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section class="wrap block" id="about" aria-labelledby="about-h">
-    <div class="entry">
-      <div class="entry-head">
-        <h2 id="about-h">About</h2>
-      </div>
-      <div class="split">
-        <figure class="portrait">
-          <!-- PHOTO: overwrite images/headshot.jpg with your own photo (portrait works best) -->
-          <div class="plate"><img class="ratio-4-5" src="images/headshot.jpg" width="960" height="1200" loading="lazy" alt="Temuuge Teluun"></div>
-        </figure>
+    <main id="main">
+      <!-- ============ INTRO ============ -->
+      <section class="wrap intro" aria-labelledby="who">
         <div>
-          <p>[A short paragraph about you: where you're from, what got you into engineering.]</p>
-          <p>[What you want to work on next, or what you're looking for, like internships or research.]</p>
-          <dl class="title-block" style="margin-top:28px">
-            <div class="wide"><dt>Interests</dt><dd>[e.g. hardware, embedded systems]</dd></div>
-            <div><dt>Languages</dt><dd>[languages you speak]</dd></div>
-            <div><dt>Outside class</dt><dd>[clubs, sports, hobbies]</dd></div>
+          <h1 id="who">Temuuge<br />Teluun</h1>
+          <!-- EDIT: one or two sentences about who you are and what you like to build -->
+          <p class="lead">
+            Hi, I'm an engineering student at Pitt and enjoy building computers,
+            playing video games, and eating good food!
+          </p>
+          <dl class="title-block">
+            <div>
+              <dt>Studying</dt>
+              <dd>Electrical Engineering</dd>
+            </div>
+            <div>
+              <dt>Year</dt>
+              <dd>First year, Class of 2030</dd>
+            </div>
+            <div class="wide">
+              <dt>School</dt>
+              <dd>Swanson School of Engineering, University of Pittsburgh</dd>
+            </div>
+            <div class="wide">
+              <dt>Email (Contact me!)</dt>
+              <dd>
+                <a href="mailto:tet95@pitt.edu">tet95@pitt.edu</a>
+              </dd>
+            </div>
           </dl>
         </div>
+        <figure>
+          <a class="plate bleed" href="uv-cabinet.html" style="display: block">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="
+                  images/prototype-600.webp 600w,
+                  images/prototype-896.webp 896w
+                "
+                sizes="(min-width: 960px) 420px, 90vw"
+              />
+              <img
+                src="images/prototype-896.jpg"
+                width="896"
+                height="1200"
+                alt="The UV Cabinet Cleaner prototype: a laser-cut wooden cabinet with its door open and a red rack inside."
+                fetchpriority="high"
+              />
+            </picture>
+          </a>
+          <figcaption>
+            <span class="fig">Fig. 1</span>A UV Cabinet Cleaner. My team's
+            design project for our Intro to Engineering Analysis class. You can
+            learn more about it on <a href="uv-cabinet.html">Sheet 2</a>.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ============ WORK ============ -->
+      <section class="wrap block" id="work" aria-labelledby="work-h">
+        <h2 id="work-h" style="font-size: clamp(26px, 3vw, 32px)">Work</h2>
+        <div class="contents-head" aria-hidden="true">
+          <span>Project</span><span>Role</span><span>Year</span
+          ><span>Sheet</span>
+        </div>
+        <ul class="contents">
+          <li>
+            <a href="uv-cabinet.html">
+              <span class="t"
+                ><b>UV Cabinet Cleaner</b
+                ><span
+                  >An enclosed cabinet that cleans various equipment with UV
+                  light instead of wipes or rags and sprays</span
+                ></span
+              >
+              <span class="r">Team of three</span>
+              <span class="y">2026</span>
+              <span class="w">Sheet 2</span>
+            </a>
+          </li>
+          <li>
+            <a href="#ehly">
+              <span class="t"
+                ><b>ehly.mn</b
+                ><span
+                  >Award winning structured learning website for the Mongolian
+                  university entrance exam.</span
+                ></span
+              >
+              <span class="r">Team Lead, Fullstack Developer</span>
+              <span class="y">2026</span>
+              <span class="w">Below</span>
+            </a>
+          </li>
+          <li>
+            <a href="#pc">
+              <span class="t"
+                ><b>PC-building business</b
+                ><span
+                  >Initially a hobby, which became a side business during
+                  high-school where I assembled and sold computers for various
+                  purposes.</span
+                ></span
+              >
+              <span class="r">Founder</span>
+              <span class="y">2023–2026</span>
+              <span class="w">Below</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ============ EHLY.MN ============ -->
+      <section class="wrap block" id="ehly" aria-labelledby="ehly-h">
+        <div class="entry">
+          <div class="entry-head">
+            <h2 id="ehly-h">ehly.vercel.app</h2>
+            <span class="mono muted">2026</span>
+          </div>
+          <div class="stack">
+            <!-- When the site is back up: delete the status line and change ehly.mn below into
+             <a href="https://ehly.mn">ehly.mn</a> -->
+            <p class="status">Backend is offline while I rebuild it</p>
+            <p>
+              Mock exams, statistics, roadmaps, theoretical lessons, and a
+              structured learning system for the General Entrance Exam (GEE)—all
+              on a single platform.
+            </p>
+            <p>Used NextJS and MySQL</p>
+            <p>
+              Rebuilding it so UI is consistent across the website, cleaning
+              messy data, adding more preparation material, possibly redo
+              Backend.
+            </p>
+            <figure>
+              <div class="plate">
+                <img
+                  class="ratio-16-10"
+                  src="images/ehly-screenshot.png"
+                  width="1440"
+                  height="900"
+                  loading="lazy"
+                  alt="Home screen of the ehly learning website"
+                />
+              </div>
+              <figcaption>
+                <span class="fig">Fig. 2</span>Snippet of the home screen layout
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PC BUSINESS ============ -->
+      <section class="wrap block" id="pc" aria-labelledby="pc-h">
+        <div class="entry">
+          <div class="entry-head">
+            <h2 id="pc-h">PC-building business</h2>
+            <span class="mono muted">2023–2026</span>
+          </div>
+          <div class="stack">
+            <!-- EDIT: replace the bracketed text -->
+            <p>
+              My interest in assembling computers first started when I couldn't
+              afford a gaming computer. I looked for every possible way to play
+              my favorite games for little money. After a year of planning, I
+              was able to purchase my first personal computer.
+            </p>
+            <p>
+              How it worked: First, I would come up with a theme or issue I
+              wanted to tackle. Then, I would take 3-4 days pricing out each
+              component I want. Finally, I would assemble a computer, do
+              rigorous testing and sell it for profit.
+            </p>
+            <p>
+              On one of my builds, I figured out I can obtain cheap, powerful
+              components. Little did I know, they would cost me time, money, and
+              my reputation as a seller. From here, I learned how important
+              integrity is and to not cheap out on the important things.
+            </p>
+            <dl class="title-block">
+              <div>
+                <dt>Role</dt>
+                <dd>Founder</dd>
+              </div>
+              <div>
+                <dt>Builds completed</dt>
+                <dd>15+</dd>
+              </div>
+              <div>
+                <dt>Customers</dt>
+                <dd>Mostly gamers and offices</dd>
+              </div>
+              <div>
+                <dt>Where</dt>
+                <dd>Ulaanbaatar, Mongolia</dd>
+              </div>
+            </dl>
+            <!-- PHOTOS: overwrite images/pc-build-1.jpg, -2.jpg, -3.jpg with your own photos (keep the same file names) -->
+            <div class="gallery three">
+              <figure>
+                <div class="plate">
+                  <img
+                    class="ratio-4-3"
+                    src="images/pc-build-1.jpg"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="Gaming PC build with a Ryzen 5 5600X and an RTX 3080"
+                  />
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 3</span>Gaming PC, Ryzen 5 5600X CPU,
+                  RTX 3080 GPU
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="plate">
+                  <img
+                    class="ratio-4-3"
+                    src="images/pc-build-2.jpeg"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="Office PC build with an Intel Core i5-14400"
+                  />
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 4</span>Office PC, i5-14400 CPU
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="plate">
+                  <img
+                    class="ratio-4-3"
+                    src="images/pc-build-3.png"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    alt="Gaming PC build with a Ryzen 5 5600 and an RX 6700 XT"
+                  />
+                </div>
+                <figcaption>
+                  <span class="fig">Fig. 5</span>Gaming PC, Ryzen 5 5600 CPU,
+                  RX6700 XT GPU
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="wrap block" id="about" aria-labelledby="about-h">
+        <div class="entry">
+          <div class="entry-head">
+            <h2 id="about-h">About me</h2>
+          </div>
+          <div class="split">
+            <figure class="portrait">
+              <!-- PHOTO: overwrite images/headshot.jpg with your own photo (portrait works best) -->
+              <div class="plate">
+                <img
+                  class="ratio-4-5"
+                  src="images/headshot.jpg"
+                  width="960"
+                  height="1200"
+                  loading="lazy"
+                  alt="Temuuge Teluun"
+                />
+              </div>
+            </figure>
+            <div>
+              <p>
+                I'm an engineering student who graduated high school in
+                Ulaanbaatar, Mongolia. I think my constant curiosity and pure
+                passion for learning more about how things work, and creating
+                useful products drove me into engineering.
+              </p>
+              <p>
+                I'm excited for my future studies and wish to study abroad as
+                well as do co-ops and internships!
+              </p>
+              <dl class="title-block" style="margin-top: 28px">
+                <div class="wide">
+                  <dt>Interests</dt>
+                  <dd>Software & Hardware!</dd>
+                </div>
+                <div>
+                  <dt>Languages</dt>
+                  <dd>English, Mongolian</dd>
+                </div>
+                <div>
+                  <dt>Outside class</dt>
+                  <dd>Traveling, exploring</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="wrap block" id="contact" aria-labelledby="contact-h">
+        <div class="entry">
+          <div class="entry-head">
+            <h2 id="contact-h">Contact</h2>
+          </div>
+          <!-- EDIT: put your real links in. Delete any row you don't need. -->
+          <ul class="links">
+            <li>
+              <span>Email</span
+              ><a href="mailto:tet95@pitt.edu">tet95@pitt.edu</a>
+            </li>
+            <li><span>Résumé</span><a href="resume.pdf">Download (PDF)</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap">
+        <span>Temuuge Teluun, 2026</span>
+        <span class="mono">Sheet 1 of 2</span>
+        <span>Updated Dec 1 2026</span>
       </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="wrap block" id="contact" aria-labelledby="contact-h">
-    <div class="entry">
-      <div class="entry-head">
-        <h2 id="contact-h">Contact</h2>
-      </div>
-      <!-- EDIT: put your real links in. Delete any row you don't need. -->
-      <ul class="links">
-        <li><span>Email</span><a href="mailto:[username]@pitt.edu">[username]@pitt.edu</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/[your-handle]">linkedin.com/in/[your-handle]</a></li>
-        <li><span>Résumé</span><a href="resume.pdf">Download (PDF)</a></li>
-      </ul>
-    </div>
-  </section>
-
-</main>
-
-<footer class="foot">
-  <div class="wrap">
-    <span>Temuuge Teluun, 2026</span>
-    <span class="mono">Sheet 1 of 2</span>
-    <span>Updated [December 2026]</span>
-  </div>
-</footer>
-</body>
+    </footer>
+    <script src="theme.js" defer></script>
+  </body>
 </html>
